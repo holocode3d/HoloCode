@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pycache/
+
+# Model weights
+*.pth
+*.safetensors
+
+# Data and experiment outputs
+datasets/
+outputs/
+wandb/
+*.log
+*.err
+*.out
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+.env
+*.key
+

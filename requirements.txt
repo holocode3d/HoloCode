@@ -1,0 +1,28 @@
+# Training / inference (use scripts/install.sh for the required install order)
+torch==2.10.0
+torchvision==0.25.0
+triton==3.6.0
+vllm==0.17.1
+ms-swift==4.0.0
+transformers==5.2.0
+qwen_vl_utils==0.0.14
+decord
+deepspeed==0.20.2
+flash-linear-attention==0.6.0
+fla-core==0.6.0
+causal-conv1d==1.7.0
+# Hopper backward kernels need tilelang with vLLM's triton 3.6.0.
+tilelang==0.1.16
+ninja
+wandb
+# causal-conv1d, flash-attn==2.8.3.post2 and pytorch3d==0.7.9 need --no-build-isolation;
+# see scripts/install.sh. vLLM/transformers metadata conflict: do not install
+# this file directly with pip install -r.
+
+# Layout metrics and GRPO rewards
+numpy
+safetensors
+tqdm
+
+# Optional: executing generated scene code in Blender (codes/gen_func.py)
+# bpy
