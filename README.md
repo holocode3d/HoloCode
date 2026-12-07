@@ -2,7 +2,7 @@
 
 Official code for **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation**.
 
-[Project page](https://holocode3d.github.io/) · Paper: _coming soon_ · [Checkpoints & Data (Hugging Face)](https://huggingface.co/collections/HoloCode/holocode)
+[Project page](https://holocode3d.github.io/) · [Paper](https://holocode3d.github.io/static/paper.pdf) · [Checkpoints & Data (Hugging Face)](https://huggingface.co/collections/HoloCode/holocode)
 
 Given a single image and 2D object boxes, HoloCode predicts **executable Blender Python layout code**: one
 `create(name=..., loc=..., rot=..., scale=...)` call per object. Three agents share this code as the scene state:
