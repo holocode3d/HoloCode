@@ -131,7 +131,7 @@ bash scripts/eval_layout.sh outputs/arranger_grpo/checkpoint-final/infer_sage_re
 **Good to know:**
 - By default, inference samples at `temperature=1.0` (matching the numbers reported in the paper), so repeated runs can vary slightly (roughly ±0.5 on mIoU / Acc@0.50). Pass `TEMPERATURE=0` if you prefer greedy decoding.
 - Useful environment overrides: `MODEL_DIR=...`, `DATA_DIR=...`, `DATASETS="sage 3dfront"`, `CUDA_VISIBLE_DEVICES=0`.
-- Rotations use 3D axis-angle representation (`ROT_MODE=axis_angle`), and predicted objects are matched to ground truth by their `name` in `create(...)`. See [codes/eval_metrics.py](codes/eval_metrics.py) for metric definitions.
+- Rotations use 3D axis-angle representation (`ROT_MODE=axis_angle`), and predicted objects are matched to ground truth by their `name` in `create(...)`. See [eval/metrics.py](eval/metrics.py) (entry point: [codes/eval_metrics.py](codes/eval_metrics.py)) for metric definitions.
 
 ---
 
@@ -182,8 +182,8 @@ NNODES=4 NODE_RANK=0 MASTER_ADDR=<rank0-ip> MASTER_PORT=29500 bash scripts/train
 | Path | Description |
 | --- | --- |
 | `scripts/` | Entry-point scripts for installation, SFT/GRPO training, inference, and evaluation |
-| `codes/` | `create()` layout interface (`gen_func.py`), GRPO reward plugin, and 3D layout metrics (`eval_metrics.py`) |
-| `eval/` | 3D rotation utilities shared by rewards and evaluation |
+| `codes/` | `create()` layout interface (`gen_func.py`), GRPO reward plugin, and CLI entry point (`eval_metrics.py`) |
+| `eval/` | Modular 3D layout evaluation package (`parser.py`, `geometry.py`, `metrics.py`, `reporting.py`, `runner.py`, `rotation_utils.py`) |
 
 ## Acknowledgements
 
