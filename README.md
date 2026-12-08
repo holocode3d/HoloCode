@@ -182,8 +182,9 @@ NNODES=4 NODE_RANK=0 MASTER_ADDR=<rank0-ip> MASTER_PORT=29500 bash scripts/train
 | Path | Description |
 | --- | --- |
 | `scripts/` | Entry-point scripts for installation, SFT/GRPO training, inference, and evaluation |
-| `codes/` | `create()` layout interface (`gen_func.py`), GRPO reward plugin, and CLI entry point (`eval_metrics.py`) |
+| `codes/` | `create()` layout interface (`gen_func.py`) and thin entry points (`eval_metrics.py`, `grpo_reward_plugin.py`) |
 | `eval/` | Modular 3D layout evaluation package (`parser.py`, `geometry.py`, `metrics.py`, `reporting.py`, `runner.py`, `rotation_utils.py`) |
+| `rewards/` | Modular GRPO 3D layout reward package (`geometry.py`, `scoring.py`, `orms.py`) |
 
 ## Acknowledgements
 
