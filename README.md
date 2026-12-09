@@ -1,6 +1,6 @@
 # HoloCode
 
-Official code for **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation**.
+Official code for **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation** (**NeurIPS 2026**).
 
 [Project Page](https://holocode3d.github.io/) · [Paper](https://arxiv.org/abs/2612.11499) · [Checkpoints & Data (Hugging Face)](https://huggingface.co/collections/HoloCode/holocode)
 
