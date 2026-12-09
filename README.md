@@ -2,7 +2,7 @@
 
 Official code for **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation**.
 
-[Project Page](https://holocode3d.github.io/) · [Paper](https://holocode3d.github.io/static/paper.pdf) · [Checkpoints & Data (Hugging Face)](https://huggingface.co/collections/HoloCode/holocode)
+[Project Page](https://holocode3d.github.io/) · [Paper](https://arxiv.org/abs/2612.11499) · [Checkpoints & Data (Hugging Face)](https://huggingface.co/collections/HoloCode/holocode)
 
 ## Overview
 
@@ -193,10 +193,11 @@ This project builds on [ms-swift](https://github.com/modelscope/ms-swift), [Qwen
 ## Citation
 
 ```bibtex
-@article{holocode,
-  title  = {HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation},
-  author = {TBD},
-  year   = {2026}
+@article{chen2026holocode,
+  title   = {HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation},
+  author  = {Hanlin Chen and Chung-Ching Lin and Yuyang Zhao and Dongyue Lu and Zhengyuan Yang and Xiaofei Wang and Kevin Lin and Zhendong Wang and Yu Yang and Lijuan Wang},
+  journal = {arXiv preprint arXiv:2612.11499},
+  year    = {2026}
 }
 ```
 
